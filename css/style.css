@@ -120,16 +120,20 @@ button {
     width: 100%;
     max-width: 428px;
     padding: 20px;
-    top: 4%;
+    top: 0;
     z-index: 99;
     left: 50%;
-    transform: translate(-50%, -50%);
+    transform: translate(-50%);
 }
 
 .hero__logo {
-    font-weight: 200; /* Тонкий */
+    font-weight: 500; /* Тонкий */
     font-size: 20px;
-    color: rgba(255, 255, 255, 0.7); /* Світло-сірий */
+    letter-spacing: 0.1em;
+    background: linear-gradient(97deg, #ff6900 0%, #f1d6c3 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
     text-transform: uppercase;
     letter-spacing: 2.5px;
 }
@@ -415,7 +419,7 @@ button {
   position: relative;
   overflow: hidden; /* Щоб фон не виходив за кути */
   padding-left: 105px; /* Простір для іконки трикутника зліва */
-  padding-right: 30px; /* Простір для візуального елемента справа */
+  padding-right: 45px; /* Простір для візуального елемента справа */
   padding-top: 30px; /* Відступ зверху */
   padding-bottom: 24px; /* Відступ знизу */
   display: flex;
@@ -432,7 +436,7 @@ button {
 
 .mistakes__item-2 {
   background-image: url('../images/frame-2.webp');
-  padding-right: 50px;
+  padding-right: 65px;
 }
 
 .mistakes__item-3 {
@@ -775,6 +779,7 @@ button {
     font-weight: 800;
     color: #ffffff;
     letter-spacing: -0.02em;
+    text-shadow: 0 0 20px #fff;
 }
 
 .guarantee {
@@ -1222,10 +1227,6 @@ button {
 }
 
 
-.asks {
-    padding-bottom: 30px;
-}
-
 .q-line{
     margin-bottom: 16px;
 }
@@ -1452,7 +1453,7 @@ button {
   }
   .mistakes__item {
     border-radius: 5.58vw;
-    padding-left: 24.42vw;
+    padding-left: 27.42vw;
     padding-right: 6.98vw;
     padding-top: 6.98vw;
     padding-bottom: 5.58vw;

@@ -824,7 +824,7 @@ button {
 }
 
 .author {
-    padding: 30px 20px 50px;
+    padding: 30px 20px;
     font-family: 'Inter', sans-serif;
     color: #ffffff;
     box-sizing: border-box;
@@ -1592,7 +1592,7 @@ button {
     font-size: 3.72vw;
   }
   .author {
-    padding: 6.98vw 4.65vw 11.63vw;
+    padding: 6.98vw 4.65vw;
   }
   .author__card {
     border-radius: 4.65vw;

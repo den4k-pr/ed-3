@@ -1310,11 +1310,11 @@ button {
     color: #f1d6c3;
 }
 
-.footer{
-    padding-bottom: 50px;
+.bottom{
+    margin-bottom: 200px;
 }
 
-.footer-title{
+.bottom-title{
     font-weight: 500;
     font-size: 17px;
     line-height: 207%;
@@ -1328,13 +1328,118 @@ button {
     -webkit-text-fill-color: transparent;
 }
 
-.footer-text{
+.bottom-text{
     font-weight: 400;
     font-size: 14px;
     line-height: 137%;
     text-align: center;
     color: #f1d6c3;
 }
+
+
+.footer-bg{
+    position: fixed;
+    z-index: 99;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    opacity: 0;
+    transform: translateY(150px);
+    transition: all .5s ease;
+}
+
+.footer {
+    background-image: url(../images/footer.webp);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    border-radius: 30px 30px 0 0;
+    padding: 25px 0;
+    
+    margin: 0 auto;
+    width: 100%;
+    max-width: 430px;
+}
+
+.footer-bg.active {
+    transform: translateY(0px);
+    opacity: 1;
+}
+
+.footer-timer {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+
+.footer-timer-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.footer-timer-value {
+    border-radius: 150px;
+    width: 67px;
+    height: 38px;
+    background: #fff;
+    color: #000;
+    font-family: "League Gothic", sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 117%;
+    text-align: center;
+}
+
+.footer-timer-time {
+    font-weight: 500;
+    font-size: 10px;
+    line-height: 100%;
+    text-align: center;
+    color: #fff;
+}
+
+.footerButton {
+    font-family: "Unbounded", sans-serif;
+    font-weight: 700;
+    font-size: 19px;
+    line-height: 122%;
+    text-transform: uppercase;
+    text-align: center;
+    color: #000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 13px;
+    margin: 15px auto 0 auto;
+    width: 293px;
+    height: 56px;
+    box-shadow: 0 0 30px 0 rgba(255, 226, 0, 0.54);
+    background: linear-gradient(108deg, #e8d9cf 0%, #c69b7b 100%);
+    transition: .2s;
+}
+
+.footerButton:active {
+    background: #4a7500;
+}
+
+
+.footer-title{
+    font-weight: 800;
+font-size: 16px;
+line-height: 100%;
+text-transform: uppercase;
+text-align: center;
+color: #000;
+padding-bottom: 10px;
+}
+
 
 @media (max-width: 430px) {
   .hero {
@@ -1745,15 +1850,15 @@ button {
     font-size: 3.72vw;
     padding-left: 10.47vw;
   }
-  .footer {
+  .bottom {
     padding-bottom: 11.63vw;
   }
-  .footer-title {
+  .bottom-title {
     font-size: 3.95vw;
     padding-bottom: 2.33vw;
     padding-top: 3.49vw;
   }
-  .footer-text {
+  .bottom-text {
     font-size: 3.26vw;
   }
 }

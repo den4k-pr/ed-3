@@ -1,0 +1,21 @@
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: normal;
+  src: url("../fonts/Inter-VariableFont_opsz,wght.ttf") format("truetype"); 
+}
+
+@font-face {
+  font-family: "Songer";
+  font-style: normal;
+  font-weight: normal;
+  src: url("../fonts/songer.otf") format("truetype"); 
+}
+
+@font-face {
+  font-family: "PathwayGothicOne-Regular";
+  font-style: normal;
+  font-weight: normal;
+  src: url("../fonts/PathwayGothicOne-Regular.ttf") format("truetype"); 
+}

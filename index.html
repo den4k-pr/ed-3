@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/fonts.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <title>Biohack</title>
+    <link rel="icon" type="image/png" href="./images/favicon.png">
+</head>
+
+<body>
+    <div class="wrapper">
+        <section class="hero">
+            <div class="hero__header">
+                <div class="hero__logo">EDGRIND</div>
+                <a href="#" class="hero__btn hero__btn-top">FIX YOUR ENERGY</a>
+            </div>
+            <div class="hero__content">
+                <h2 class="hero__title"><span>YOUR</span><br> ENERGY<br>AUDIT</h2>
+                <div class="hero__subtitle">FIND & SOLVE</div>
+                <ul class="hero__list">
+                    <li>Where your energy leaks</li>
+                    <li>Why nothing you try sticks</li>
+                    <li>What to fix first</li>
+                </ul>
+                <div class="hero__description">
+                    <p>First clarity from first answers | 3 months access</p>
+                    <p>Personalized result + Action plan & Protocols set</p>
+                </div>
+                <div class="hero__price-wrapper">
+                    <span class="hero__price">€29</span>
+                    <span class="hero__old-price">€99</span>
+                </div>
+                <a href="#" class="hero__btn hero__btn-bottom">FIX YOUR ENERGY</a>
+            </div>
+        </section>
+        <section class="pillars">
+            <h2 class="mainTitle">
+                Your energy is not <span>“low”</span>. It’s <br>leaking through <span>4 systems:</span>
+            </h2>
+            <div class="pillars__grid">
+                <div class="pillars__item">
+                <div class="pillars__icon-wrapper">
+                    <img src="./images/en-icon-1.webp" alt="Input Pillar Icon">
+                </div>
+                <h3 class="pillars__title">INPUT</h3>
+                <p class="pillars__subtitle">fuel & timing</p>
+                </div>
+                <div class="pillars__item">
+                <div class="pillars__icon-wrapper">
+                    <img src="./images/en-icon-2.webp" alt="Recovery Pillar Icon">
+                </div>
+                <h3 class="pillars__title">RECOVERY</h3>
+                <p class="pillars__subtitle">sleep & reset</p>
+                </div>
+                <div class="pillars__item">
+                <div class="pillars__icon-wrapper">
+                    <img src="./images/en-icon-3.webp" alt="Stress Pillar Icon">
+                </div>
+                <h3 class="pillars__title">STRESS</h3>
+                <p class="pillars__subtitle">nervous system state</p>
+                </div>
+                <div class="pillars__item">
+                <div class="pillars__icon-wrapper">
+                    <img src="./images/en-icon-4.webp" alt="Output Pillar Icon">
+                </div>
+                <h3 class="pillars__title">OUTPUT</h3>
+                <p class="pillars__subtitle">movement & load</p>
+                </div>
+            </div>
+        </section>
+        <section class="mistakes">
+            <div class="mistakes__container">
+                <div class="mistakes__item mistakes__item-1">
+                <h3 class="mistakes__title">Supplements that <br><span class="mistakes__title-accent">cancel each other</span></h3>
+                <p class="mistakes__desc">Taking magnesium with caffeine. Iron with coffee. Zinc at the wrong time. Good inputs. Wrong order. Zero compounding.</p>
+                </div>
+                <div class="mistakes__item mistakes__item-2">
+                <h3 class="mistakes__title">Training that drains <br><span class="mistakes__title-accent">instead of charges</span></h3>
+                <p class="mistakes__desc">Intensity without the recovery structure to absorb it. You’re spending without earning.</p>
+                </div>
+                <div class="mistakes__item mistakes__item-3">
+                <h3 class="mistakes__title">Sleep that doesn't <br><span class="mistakes__title-accent">recover you</span></h3>
+                <p class="mistakes__desc">The hours are there. The depth isn’t. Because the preparation for sleep starts at 7am — not 11pm.</p>
+                </div>
+                <div class="mistakes__item mistakes__item-4">
+                <h3 class="mistakes__title">Energy that works <br><span class="mistakes__title-accent">just some days</span></h3>
+                <p class="mistakes__desc">That inconsistency is a system issue. Not a motivation issue.</p>
+                </div>
+            </div>
+        </section>
+        <section class="status">
+            <div class="status__content">
+                <span class="status__label">If one breaks &rarr; </span>
+                <span class="status__main">EVERYTHING FEELS HARDER</span>
+                <span class="status__label status__label--sub">than it should</span>
+            </div>
+        </section>
+        <section class="problems">
+            <div class="problems__item problems__item--1">
+                <h3 class="problems__title">Brain</h3>
+                <p class="problems__text">Brain fog all day</p>
+            </div>
+            <div class="problems__item problems__item--2">
+                <h3 class="problems__title">Energy</h3>
+                <p class="problems__text">Energy crashes at the same time</p>
+            </div>
+            <div class="problems__item problems__item--3">
+                <h3 class="problems__title">Sleep</h3>
+                <p class="problems__text">Sleep doesn't recover you</p>
+            </div>
+            <div class="problems__item problems__item--4">
+                <h3 class="problems__title">Training</h3>
+                <p class="problems__text">Training drains more than it builds</p>
+            </div>
+            <div class="problems__item problems__item--5">
+                <h3 class="problems__title">Nothing</h3>
+                <p class="problems__text">Nothing actually sticks</p>
+            </div>
+        </section>
+        <section class="solution">
+            <div class="solution__content">
+                <h2 class="mainTitle">
+                    <span>Stop Guessing</span><br>
+                    where there is a Solution
+                </h2>
+                
+                <p class="solution__intro">Energy Audit shows:</p>
+                
+                <ul class="solution__list">
+                    <li class="solution__item">
+                        <div class="solution__icon">
+                            <img src="./images/icon-1.webp" alt="">
+                        </div>
+                        <p class="solution__text">Your <strong>EXACT ENERGY PATTERN</strong></p>
+                    </li>
+                    <li class="solution__item">
+                        <div class="solution__icon">
+                            <img src="./images/icon-2.webp" alt="">
+                        </div>
+                        <p class="solution__text">Your <strong>DOMINANT LEAK</strong></p>
+                    </li>
+                    <li class="solution__item">
+                        <div class="solution__icon">
+                            <img src="./images/icon-3.webp" alt="">
+                        </div>
+                        <p class="solution__text">Your <strong>WRONG ASSUMPTIONS</strong></p>
+                    </li>
+                    <li class="solution__item">
+                        <div class="solution__icon">
+                            <img src="./images/icon-4.webp" alt="">
+                        </div>
+                        <p class="solution__text">Your <strong>STARTING POINT</strong></p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="offer">
+            <h2 class="mainTitle">
+                <span> What you receive.</span>
+                <p>What it's worth.</p>
+            </h2>
+            <div class="offer__list">
+                <div class="offer__item">
+                    <div class="offer__icon">
+                        <img src="./images/icon-1.webp" alt="">
+                    </div>
+                    <div class="offer__content">
+                        <h3 class="offer__title">The Energy drain profile assessment</h3>
+                        <ul class="offer__bullets">
+                            <li>Online diagnostic</li>
+                            <li>4 sections</li>
+                            <li>Maps your pattern across all failure categories</li>
+                        </ul>
+                        <div class="offer__divider"></div>
+                        <div class="offer__value">Value: <strong>€50</strong></div>
+                    </div>
+                </div>
+
+                <div class="offer__item">
+                    <div class="offer__icon">
+                        <img src="./images/icon-5.webp" alt="">
+                    </div>
+                    <div class="offer__content">
+                        <h3 class="offer__title">Your personal EDP report</h3>
+                        <ul class="offer__bullets">
+                            <li>Your dominant pattern</li>
+                            <li>The mechanism behind it</li>
+                            <li>Written as a diagnosis - not a score, not a type</li>
+                        </ul>
+                        <div class="offer__divider"></div>
+                        <div class="offer__value">Value: <strong>€50</strong></div>
+                    </div>
+                </div>
+
+                <div class="offer__item">
+                    <div class="offer__icon">
+                        <img src="./images/icon-6.webp" alt="">
+                    </div>
+                    <div class="offer__content">
+                        <h3 class="offer__title">Pattern-Specific protocol</h3>
+                        <ul class="offer__bullets">
+                            <li>A step-by-step intervention built around your result</li>
+                            <li>Not a general programme - a targeted fix</li>
+                        </ul>
+                        <div class="offer__divider"></div>
+                        <div class="offer__value">Value: <strong>€50</strong></div>
+                    </div>
+                </div>
+
+                <div class="offer__item">
+                    <div class="offer__icon">
+                        <img src="./images/icon-7.webp" alt="">
+                    </div>
+                    <div class="offer__content">
+                        <h3 class="offer__title">14-Day Implementation plan</h3>
+                        <ul class="offer__bullets">
+                            <li>Exactly what to do, in what order, from Day 1</li>
+                            <li>Sequenced around your failure pattern</li>
+                        </ul>
+                        <div class="offer__divider"></div>
+                        <div class="offer__value">Value: <strong>€30</strong></div>
+                    </div>
+                </div>
+
+                <div class="offer__item">
+                    <div class="offer__icon">
+                        <img src="./images/icon-8.webp" alt="">
+                    </div>
+                    <div class="offer__content">
+                        <h3 class="offer__title">Progress Markers (Day 7 + Day 14)</h3>
+                        <ul class="offer__bullets">
+                            <li>Specific signals that confirm your pattern is shifting</li>
+                            <li>You see the data</li>
+                            <li>You know it's working</li>
+                        </ul>
+                        <div class="offer__divider"></div>
+                        <div class="offer__value">Value: <strong>€20</strong></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="offer__summary">
+                <div class="offer__total">Total value: <span>€200</span></div>
+                <div class="offer__final">
+                    <span class="offer__final-label">Your price today:</span>
+                    <span class="offer__final-price">€29</span>
+                </div>
+            </div>
+        </section>
+        <section class="guarantee">
+            <div class="guarantee__header">
+                <img src="./images/Union.webp" alt="" class="guarantee__icon">
+                <h2 class="guarantee__title">TRY IT. RISK-FREE.</h2>
+            </div>
+            <p class="guarantee__text">If you don't get clarity on your energy within 14 days: full refund. No friction</p>
+        </section>
+        <section class="author">
+            <div class="author__card">
+                <h2 class="author__name">EDWARD<br>MUSANGA</h2>
+                <img src="./images/ed.webp" alt="Edward Musanga" class="author__photo">
+            </div>
+
+            <div class="author__quote-wrapper">
+                <svg class="author__quote-icon" viewBox="0 0 44 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12.9 37.4H0L6.4 18.2H1.6V0H18.2V19.8L12.9 37.4ZM38.7 37.4H25.8L32.2 18.2H27.4V0H44V19.8L38.7 37.4Z" fill="#e2bfa7"/>
+                </svg>
+                <p class="author__quote-text">"Most men I work with are not failing because of effort. They are failing because they have been solving the wrong problem — with full discipline and zero diagnosis. The Energy Audit is what I do in the first session with every serious client. Formalised into a system anyone can run."</p>
+            </div>
+
+            <p class="author__description">I was same - Training was never the problem. I was competing at a high level while managing real life, work, pressure.</p>
+
+            <div class="author__gallery">
+                <img src="./images/elements.webp" alt="Training Elements">
+            </div>
+
+            <ul class="author__stats">
+                <li class="author__stat-item">
+                    <div class="author__stat-icon">
+                        <img src="./images/icon-9.webp" alt="">
+                    </div>
+                    <p class="author__stat-text"><strong>19 YEARS</strong> of training & performance work</p>
+                </li>
+                <li class="author__stat-item">
+                    <div class="author__stat-icon">
+                        <img src="./images/icon-10.webp" alt="">
+                    </div>
+                    <p class="author__stat-text"><strong>EUROPEAN VICE CHAMPION</strong> in Bodybuilding</p>
+                </li>
+                <li class="author__stat-item">
+                    <div class="author__stat-icon">
+                        <img src="./images/icon-11.webp" alt="">
+                    </div>
+                    <p class="author__stat-text"><strong>1000+ ATHLETES</strong>, founders, and high-output men coached</p>
+                </li>
+            </ul>
+        </section>
+          <section class="custom-slider-section">
+                    <h2 class="mainTitle"><span>Testimonials</span></h2>
+                    <div class="second-swiper swiper swiper-initialized swiper-horizontal swiper-backface-hidden">
+                        <div class="swiper-wrapper" id="swiper-wrapper-e75d53c1104bffaf0" aria-live="polite">
+
+                            <!-- 1 -->
+                            <div class="swiper-slide" role="group" aria-label="1 / 12" data-swiper-slide-index="0">
+                                <img class="rev-img" src="./images/reviews/slide1.webp" alt="Review slide 1" width="384"
+                                    height="auto" fetchpriority="high" decoding="async">
+                            </div>
+
+                            <!-- 2 -->
+                            <div class="swiper-slide" role="group" aria-label="2 / 12" data-swiper-slide-index="1">
+                                <img class="rev-img" src="./images/reviews/slide2.webp" alt="Review slide 2"
+                                    loading="lazy" decoding="async" width="384" height="auto">
+                            </div>
+
+                            <!-- 3 -->
+                            <div class="swiper-slide" role="group" aria-label="3 / 12" data-swiper-slide-index="2">
+                                <img class="rev-img" src="./images/reviews/slide3.webp" alt="Review slide 3"
+                                    loading="lazy" decoding="async" width="384" height="auto">
+                            </div>
+
+                            <!-- 4 -->
+                            <div class="swiper-slide" role="group" aria-label="4 / 12" data-swiper-slide-index="3">
+                                <img class="rev-img" src="./images/reviews/slide4.webp" alt="Review slide 4"
+                                    loading="lazy" decoding="async" width="384" height="auto">
+                            </div>
+
+                            <!-- 5 -->
+                            <div class="swiper-slide" role="group" aria-label="5 / 12" data-swiper-slide-index="4">
+                                <img class="rev-img" src="./images/reviews/slide5.webp" alt="Review slide 5"
+                                    loading="lazy" decoding="async" width="384" height="auto">
+                            </div>
+
+                            <!-- 6 -->
+                            <div class="swiper-slide" role="group" aria-label="6 / 12" data-swiper-slide-index="5">
+                                <img class="rev-img" src="./images/reviews/slide6.webp" alt="Review slide 6"
+                                    loading="lazy" decoding="async" width="384" height="auto">
+                            </div>
+
+                            <!-- 7 -->
+                            <div class="swiper-slide" role="group" aria-label="7 / 12" data-swiper-slide-index="6">
+                                <img class="rev-img" src="./images/reviews/slide7.webp" alt="Review slide 7"
+                                    loading="lazy" decoding="async" width="384" height="auto">
+                            </div>
+
+                            <!-- 8 -->
+                            <div class="swiper-slide" role="group" aria-label="8 / 12" data-swiper-slide-index="7">
+                                <img class="rev-img" src="./images/reviews/slide8.webp" alt="Review slide 8"
+                                    loading="lazy" decoding="async" width="384" height="auto">
+                            </div>
+
+                            <!-- 9 -->
+                            <div class="swiper-slide" role="group" aria-label="9 / 12" data-swiper-slide-index="8">
+                                <img class="rev-img" src="./images/reviews/slide9.webp" alt="Review slide 9"
+                                    loading="lazy" decoding="async" width="384" height="auto">
+                            </div>
+
+                            <!-- 10 -->
+                            <div class="swiper-slide" role="group" aria-label="10 / 12" data-swiper-slide-index="9">
+                                <img class="rev-img" src="./images/reviews/slide10.webp" alt="Review slide 10"
+                                    loading="lazy" decoding="async" width="384" height="auto">
+                            </div>
+
+                            <!-- 11 -->
+                            <div class="swiper-slide" role="group" aria-label="11 / 12" data-swiper-slide-index="10">
+                                <img class="rev-img" src="./images/reviews/slide11.webp" alt="Review slide 11"
+                                    loading="lazy" decoding="async" width="384" height="auto">
+                            </div>
+
+                            <!-- 12 -->
+                            <div class="swiper-slide" role="group" aria-label="12 / 12" data-swiper-slide-index="11">
+                                <img class="rev-img" src="./images/reviews/slide12.webp" alt="Review slide 12"
+                                    loading="lazy" decoding="async" width="384" height="auto">
+                            </div>
+                        </div>
+                        <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span>
+                    </div>
+
+                    <div class="slider-controls-group">
+                        <div
+                            class="second-slider-pagination swiper-pagination swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal">
+                            <span class="swiper-pagination-bullet swiper-pagination-bullet-active" tabindex="0"
+                                role="button" aria-label="Go to slide 1" aria-current="true"></span><span
+                                class="swiper-pagination-bullet" tabindex="0" role="button"
+                                aria-label="Go to slide 2"></span><span class="swiper-pagination-bullet" tabindex="0"
+                                role="button" aria-label="Go to slide 3"></span></div>
+
+                    </div>
+
+                </section>
+        <section class="symptoms">
+            <h2 class="mainTitle">
+                This Stack was <br> <span>made for You</span>
+            </h2>
+            <div class="symptoms__list">
+                <div class="symptoms__card symptoms__card--1">
+                    <h3 class="symptoms__title">YOU'RE DISCIPLINED — BUT RUNNING AT 60%</h3>
+                    <div class="symptoms__box">
+                        <p>You show up. You push. You execute.<br>But you know your output doesn't<br>match your potential.</p>
+                    </div>
+                </div>
+
+                <div class="symptoms__card symptoms__card--2">
+                    <h3 class="symptoms__title">YOU'RE PRODUCTIVE — BUT ALWAYS DRAINED</h3>
+                    <div class="symptoms__box">
+                        <p>You get things done... but by the end of the<br>day, there's nothing left.</p>
+                    </div>
+                </div>
+
+                <div class="symptoms__card symptoms__card--3">
+                    <h3 class="symptoms__title">YOU TRAIN — BUT IT DOESN'T TRANSLATE</h3>
+                    <div class="symptoms__box">
+                        <p>Workouts are there. Effort is there. Energy,<br>recovery, and results are inconsistent.</p>
+                    </div>
+                </div>
+
+                <div class="symptoms__card symptoms__card--4">
+                    <h3 class="symptoms__title">YOUR FOCUS COMES IN WAVES</h3>
+                    <div class="symptoms__box">
+                        <p>Some days you're sharp. Most days you're<br>just pushing through.</p>
+                    </div>
+                </div>
+
+                <div class="symptoms__card symptoms__card--5">
+                    <h3 class="symptoms__title">YOU FEEL LIKE SOMETHING IS OFF —<br>BUT CAN'T EXPLAIN IT</h3>
+                    <div class="symptoms__box">
+                        <p>You're not broken.<br>But you're not operating at full capacity either.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="symptoms__audit">
+                <h2 class="symptoms__audit-title">
+                    <span class="symptoms__highlight">ENERGY AUDIT</span> DOES ONE THING<br>DIFFERENTLY: IT IDENTIFIES YOUR<br><span class="symptoms__highlight">DOMINANT LEAK FIRST</span>
+                </h2>
+                
+                <p class="symptoms__audit-subtitle">Then shows:</p>
+                <ul class="symptoms__audit-list">
+                    <li><span class="symptoms__q">?</span> what's broken,</li>
+                    <li><span class="symptoms__q">?</span> why it's happening</li>
+                    <li><span class="symptoms__q">?</span> what to change immediately</li>
+                </ul>
+                
+                <img src="./images/charge.webp" alt="" class="symptoms__audit-img">
+            </div>
+        </section>
+        <section class="asks" style="padding-left: 10px; padding-right: 10px; padding-top: 20px;" id="faq">
+            <h2 class="mainTitle">
+                <span>FAQS</span>
+            </h2>
+            <div class="asksContainer">
+                <div class="asksContainer-item">
+                    <div class="asksContainer-item-top">
+                        <div>
+                        <h3 class="q">Q</h3>
+                        <p class="mainText">
+                            Do you want more than just exercises — a complete solution for your body?
+                        </p>
+                        </div>
+                        <img src="./images/q-arrow.webp" class="q-arrow" alt="">
+                    </div>
+                    <div class="asksContainer-item-bottom">
+                        <p class="mainText">
+                            We combine stretching, mobility, and deep recovery work, offering a comprehensive approach for holistic health, not just isolated results
+                        </p>
+                    </div>
+                </div>
+                <img src="./images/line.png" class="q-line" alt="">
+                <div class="asksContainer-item">
+                    <div class="asksContainer-item-top">
+                        <div>
+                        <h3 class="q">Q</h3>
+                        <p class="mainText">
+                            Struggling with inconsistent training or frustrated by slow results?
+                        </p>
+                        </div>
+                        <img src="./images/q-arrow.webp" class="q-arrow" alt="">
+                    </div>
+                    <div class="asksContainer-item-bottom">
+                        <p class="mainText">
+                            With access to three specialized courses for a full year, you'll see consistent progress at your own pace. + our continuous support, and personalized feedback ensure you stay motivated and on track until you reach your goals
+                        </p>
+                    </div>
+                </div>
+                <img src="./images/line.png" class="q-line" alt="">
+                <div class="asksContainer-item">
+                    <div class="asksContainer-item-top">
+                        <div>
+                        <h3 class="q">Q</h3>
+                        <p class="mainText">
+                            Is this course suitable for beginners?
+                        </p>
+                        </div>
+                        <img src="./images/q-arrow.webp" class="q-arrow" alt="">
+                    </div>
+                    <div class="asksContainer-item-bottom">
+                        <p class="mainText">
+                            Absolutely! Whether you're just starting or have been working on flexibility for a while, this course is designed for all levels. You’ll get step-by-step guidance, so you’ll feel confident every step of the way, even if you're new to flexibility training
+                        </p>
+                    </div>
+                </div>
+                <img src="./images/line.png" class="q-line" alt="">
+                <div class="asksContainer-item">
+                    <div class="asksContainer-item-top">
+                        <div>
+                        <h3 class="q">Q</h3>
+                        <p class="mainText">
+                            What if I don’t get access to the course right away?
+                        </p>
+                        </div>
+                        <img src="./images/q-arrow.webp" class="q-arrow" alt="">
+                    </div>
+                    <div class="asksContainer-item-bottom">
+                        <p class="mainText">
+                            If there’s any issue, we’ll fix it immediately! Simply reach out to our support team, and we’ll ensure you get access within 24 hours. We’re here to make sure you can start training right away!
+                        </p>
+                    </div>
+                </div>
+                <img src="./images/line.png" class="q-line" alt="">
+                <div class="asksContainer-item">
+                    <div class="asksContainer-item-top">
+                        <div>
+                        <h3 class="q">Q</h3>
+                        <p class="mainText">
+                            Why choose our 4-in-1 course?
+                        </p>
+                        </div>
+                        <img src="./images/q-arrow.webp" class="q-arrow" alt="">
+                    </div>
+                    <div class="asksContainer-item-bottom">
+                        <p class="mainText">
+                            This course isn’t just about stretching — it’s about improving your overall well-being. With our proven techniques and expert guidance, you’ll feel stronger, more confident, and healthier with every session
+                        </p>
+                    </div>
+                </div>
+                <img src="./images/line.png" class="q-line" alt="">
+                <div class="asksContainer-item">
+                    <div class="asksContainer-item-top">
+                        <div>
+                        <h3 class="q">Q</h3>
+                        <p class="mainText">
+                            Will I have personal support throughout the course?
+                        </p>
+                        </div>
+                        <img src="./images/q-arrow.webp" class="q-arrow" alt="">
+                    </div>
+                    <div class="asksContainer-item-bottom">
+                        <p class="mainText">
+                            Yes! We offer ongoing support and are here to guide you on your journey. If you have questions, need advice, or want to share your progress, our team is always available to help you stay on track and motivated
+                        </p>
+                    </div>
+                </div>
+                <img src="./images/line.png" class="q-line" alt="">
+                <div class="asksContainer-item">
+                    <div class="asksContainer-item-top">
+                        <div>
+                        <h3 class="q">Q</h3>
+                        <p class="mainText">
+                            How long will it take for me to see results?
+                        </p>
+                        </div>
+                        <img src="./images/q-arrow.webp" class="q-arrow" alt="">
+                    </div>
+                    <div class="asksContainer-item-bottom">
+                        <p class="mainText">
+                            Flexibility is a journey — with consistent practice, you’ll start seeing noticeable improvements in just 2-4 weeks. If you stick with it, your progress will grow faster, and soon you'll be hitting new goals!
+                        </p>
+                    </div>
+                </div>
+                <img src="./images/line.png" class="q-line" alt="">
+                <div class="asksContainer-item">
+                    <div class="asksContainer-item-top">
+                        <div>
+                        <h3 class="q">Q</h3>
+                        <p class="mainText">
+                            Do I need special equipment for the course?
+                        </p>
+                        </div>
+                        <img src="./images/q-arrow.webp" class="q-arrow" alt="">
+                    </div>
+                    <div class="asksContainer-item-bottom">
+                        <p class="mainText">
+                            The only equipment you need is a yoga mat and blocks. This course is designed to be done at home, without the need for fancy gym gear. You can practice in the comfort of your own space, making it easy and convenient to get started!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="footer">
+            <img src="./images/line.png" class="q-line" alt="">
+            <h3 class="footer-title">
+                EDGRIND
+            </h3>
+            <p class="footer-text">
+                © 2025 EDGRIND · Edward Musanga <br>
+                A ZBL Company BV product · Results may vary. <br>
+                This is a digital educational product, not medical advice.
+            </p>
+        </footer>
+    </div>
+        <script defer>
+            document.addEventListener('DOMContentLoaded', () => {
+                const footer = document.getElementById('footer-bg'); // елемент, до якого додамо клас
+                if (!footer) return;
+
+                window.addEventListener('scroll', () => {
+                    // Перевіряємо, скільки проскролено
+                    if (window.scrollY >= 200) {
+                        footer.classList.add('active');
+                    } else {
+                        footer.classList.remove('active');
+                    }
+                });
+            });
+        </script>
+        <script src="./js/app.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="./js/slider.js"></script>
+</body>
+
+
+</html>
